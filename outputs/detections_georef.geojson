@@ -1,0 +1,1886 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2716234,
+          13.0868775
+        ]
+      },
+      "properties": {
+        "track_id": 1,
+        "class": "building",
+        "lat": 13.0868775,
+        "lon": 80.2716234,
+        "n_frames": 6,
+        "first_seen": 0.0,
+        "last_seen": 0.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2715429,
+          13.0876012
+        ]
+      },
+      "properties": {
+        "track_id": 3,
+        "class": "person",
+        "lat": 13.0876012,
+        "lon": 80.2715429,
+        "n_frames": 10,
+        "first_seen": 0.0,
+        "last_seen": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2727271,
+          13.0872703
+        ]
+      },
+      "properties": {
+        "track_id": 4,
+        "class": "building",
+        "lat": 13.0872703,
+        "lon": 80.2727271,
+        "n_frames": 15,
+        "first_seen": 1.7,
+        "last_seen": 3.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2728498,
+          13.087382
+        ]
+      },
+      "properties": {
+        "track_id": 5,
+        "class": "person",
+        "lat": 13.087382,
+        "lon": 80.2728498,
+        "n_frames": 6,
+        "first_seen": 1.8,
+        "last_seen": 2.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2728498,
+          13.0873844
+        ]
+      },
+      "properties": {
+        "track_id": 6,
+        "class": "person",
+        "lat": 13.0873844,
+        "lon": 80.2728498,
+        "n_frames": 12,
+        "first_seen": 2.5,
+        "last_seen": 3.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2741507,
+          13.0868925
+        ]
+      },
+      "properties": {
+        "track_id": 7,
+        "class": "person",
+        "lat": 13.0868925,
+        "lon": 80.2741507,
+        "n_frames": 5,
+        "first_seen": 4.5,
+        "last_seen": 4.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2741257,
+          13.0869179
+        ]
+      },
+      "properties": {
+        "track_id": 8,
+        "class": "person",
+        "lat": 13.0869179,
+        "lon": 80.2741257,
+        "n_frames": 13,
+        "first_seen": 5.1,
+        "last_seen": 6.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2745573,
+          13.0874935
+        ]
+      },
+      "properties": {
+        "track_id": 9,
+        "class": "vehicle",
+        "lat": 13.0874935,
+        "lon": 80.2745573,
+        "n_frames": 20,
+        "first_seen": 5.4,
+        "last_seen": 7.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.274686,
+          13.0867369
+        ]
+      },
+      "properties": {
+        "track_id": 10,
+        "class": "person",
+        "lat": 13.0867369,
+        "lon": 80.274686,
+        "n_frames": 10,
+        "first_seen": 5.7,
+        "last_seen": 6.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2746855,
+          13.086746
+        ]
+      },
+      "properties": {
+        "track_id": 11,
+        "class": "person",
+        "lat": 13.086746,
+        "lon": 80.2746855,
+        "n_frames": 8,
+        "first_seen": 6.8,
+        "last_seen": 7.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2758607,
+          13.0872128
+        ]
+      },
+      "properties": {
+        "track_id": 12,
+        "class": "building",
+        "lat": 13.0872128,
+        "lon": 80.2758607,
+        "n_frames": 11,
+        "first_seen": 8.0,
+        "last_seen": 10.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2754836,
+          13.0869503
+        ]
+      },
+      "properties": {
+        "track_id": 13,
+        "class": "building",
+        "lat": 13.0869503,
+        "lon": 80.2754836,
+        "n_frames": 5,
+        "first_seen": 7.5,
+        "last_seen": 7.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2754731,
+          13.0871914
+        ]
+      },
+      "properties": {
+        "track_id": 14,
+        "class": "building",
+        "lat": 13.0871914,
+        "lon": 80.2754731,
+        "n_frames": 15,
+        "first_seen": 7.4,
+        "last_seen": 8.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2754825,
+          13.0871893
+        ]
+      },
+      "properties": {
+        "track_id": 15,
+        "class": "building",
+        "lat": 13.0871893,
+        "lon": 80.2754825,
+        "n_frames": 5,
+        "first_seen": 7.5,
+        "last_seen": 7.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2754417,
+          13.0875286
+        ]
+      },
+      "properties": {
+        "track_id": 16,
+        "class": "building",
+        "lat": 13.0875286,
+        "lon": 80.2754417,
+        "n_frames": 6,
+        "first_seen": 7.4,
+        "last_seen": 7.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2755052,
+          13.0867902
+        ]
+      },
+      "properties": {
+        "track_id": 17,
+        "class": "building",
+        "lat": 13.0867902,
+        "lon": 80.2755052,
+        "n_frames": 5,
+        "first_seen": 7.5,
+        "last_seen": 7.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2754781,
+          13.0869443
+        ]
+      },
+      "properties": {
+        "track_id": 19,
+        "class": "building",
+        "lat": 13.0869443,
+        "lon": 80.2754781,
+        "n_frames": 16,
+        "first_seen": 8.0,
+        "last_seen": 9.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2754393,
+          13.0873595
+        ]
+      },
+      "properties": {
+        "track_id": 21,
+        "class": "building",
+        "lat": 13.0873595,
+        "lon": 80.2754393,
+        "n_frames": 4,
+        "first_seen": 8.0,
+        "last_seen": 8.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2754428,
+          13.0874401
+        ]
+      },
+      "properties": {
+        "track_id": 22,
+        "class": "building",
+        "lat": 13.0874401,
+        "lon": 80.2754428,
+        "n_frames": 4,
+        "first_seen": 8.0,
+        "last_seen": 8.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2754966,
+          13.0867707
+        ]
+      },
+      "properties": {
+        "track_id": 23,
+        "class": "building",
+        "lat": 13.0867707,
+        "lon": 80.2754966,
+        "n_frames": 18,
+        "first_seen": 8.2,
+        "last_seen": 9.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27592,
+          13.0874861
+        ]
+      },
+      "properties": {
+        "track_id": 26,
+        "class": "building",
+        "lat": 13.0874861,
+        "lon": 80.27592,
+        "n_frames": 3,
+        "first_seen": 8.1,
+        "last_seen": 8.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2757674,
+          13.0874868
+        ]
+      },
+      "properties": {
+        "track_id": 28,
+        "class": "building",
+        "lat": 13.0874868,
+        "lon": 80.2757674,
+        "n_frames": 5,
+        "first_seen": 8.0,
+        "last_seen": 8.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2758777,
+          13.086731
+        ]
+      },
+      "properties": {
+        "track_id": 30,
+        "class": "building",
+        "lat": 13.086731,
+        "lon": 80.2758777,
+        "n_frames": 16,
+        "first_seen": 8.4,
+        "last_seen": 9.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2758243,
+          13.0867119
+        ]
+      },
+      "properties": {
+        "track_id": 31,
+        "class": "building",
+        "lat": 13.0867119,
+        "lon": 80.2758243,
+        "n_frames": 8,
+        "first_seen": 8.4,
+        "last_seen": 9.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2758206,
+          13.0868086
+        ]
+      },
+      "properties": {
+        "track_id": 32,
+        "class": "building",
+        "lat": 13.0868086,
+        "lon": 80.2758206,
+        "n_frames": 16,
+        "first_seen": 8.0,
+        "last_seen": 9.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2759231,
+          13.0867148
+        ]
+      },
+      "properties": {
+        "track_id": 33,
+        "class": "building",
+        "lat": 13.0867148,
+        "lon": 80.2759231,
+        "n_frames": 6,
+        "first_seen": 8.0,
+        "last_seen": 9.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2758222,
+          13.0869185
+        ]
+      },
+      "properties": {
+        "track_id": 34,
+        "class": "building",
+        "lat": 13.0869185,
+        "lon": 80.2758222,
+        "n_frames": 16,
+        "first_seen": 8.0,
+        "last_seen": 9.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.275919,
+          13.08695
+        ]
+      },
+      "properties": {
+        "track_id": 35,
+        "class": "building",
+        "lat": 13.08695,
+        "lon": 80.275919,
+        "n_frames": 12,
+        "first_seen": 8.1,
+        "last_seen": 9.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.275659,
+          13.0855342
+        ]
+      },
+      "properties": {
+        "track_id": 36,
+        "class": "building",
+        "lat": 13.0855342,
+        "lon": 80.275659,
+        "n_frames": 2,
+        "first_seen": 10.8,
+        "last_seen": 10.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2758236,
+          13.0870041
+        ]
+      },
+      "properties": {
+        "track_id": 38,
+        "class": "building",
+        "lat": 13.0870041,
+        "lon": 80.2758236,
+        "n_frames": 17,
+        "first_seen": 8.2,
+        "last_seen": 9.8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2755697,
+          13.0862823
+        ]
+      },
+      "properties": {
+        "track_id": 39,
+        "class": "building",
+        "lat": 13.0862823,
+        "lon": 80.2755697,
+        "n_frames": 13,
+        "first_seen": 9.3,
+        "last_seen": 10.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2755539,
+          13.086432
+        ]
+      },
+      "properties": {
+        "track_id": 43,
+        "class": "building",
+        "lat": 13.086432,
+        "lon": 80.2755539,
+        "n_frames": 18,
+        "first_seen": 8.7,
+        "last_seen": 10.8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27591,
+          13.0862621
+        ]
+      },
+      "properties": {
+        "track_id": 44,
+        "class": "building",
+        "lat": 13.0862621,
+        "lon": 80.27591,
+        "n_frames": 10,
+        "first_seen": 9.6,
+        "last_seen": 10.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2755221,
+          13.0865687
+        ]
+      },
+      "properties": {
+        "track_id": 45,
+        "class": "building",
+        "lat": 13.0865687,
+        "lon": 80.2755221,
+        "n_frames": 17,
+        "first_seen": 9.0,
+        "last_seen": 11.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2751331,
+          13.0863375
+        ]
+      },
+      "properties": {
+        "track_id": 46,
+        "class": "person",
+        "lat": 13.0863375,
+        "lon": 80.2751331,
+        "n_frames": 12,
+        "first_seen": 9.1,
+        "last_seen": 10.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2758885,
+          13.0862427
+        ]
+      },
+      "properties": {
+        "track_id": 47,
+        "class": "building",
+        "lat": 13.0862427,
+        "lon": 80.2758885,
+        "n_frames": 15,
+        "first_seen": 9.2,
+        "last_seen": 10.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.275903,
+          13.0861771
+        ]
+      },
+      "properties": {
+        "track_id": 48,
+        "class": "building",
+        "lat": 13.0861771,
+        "lon": 80.275903,
+        "n_frames": 12,
+        "first_seen": 9.3,
+        "last_seen": 10.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2758828,
+          13.0861781
+        ]
+      },
+      "properties": {
+        "track_id": 49,
+        "class": "building",
+        "lat": 13.0861781,
+        "lon": 80.2758828,
+        "n_frames": 1,
+        "first_seen": 9.5,
+        "last_seen": 9.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2759432,
+          13.0860047
+        ]
+      },
+      "properties": {
+        "track_id": 50,
+        "class": "building",
+        "lat": 13.0860047,
+        "lon": 80.2759432,
+        "n_frames": 1,
+        "first_seen": 9.8,
+        "last_seen": 9.8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2758,
+          13.086875
+        ]
+      },
+      "properties": {
+        "track_id": 51,
+        "class": "building",
+        "lat": 13.086875,
+        "lon": 80.2758,
+        "n_frames": 3,
+        "first_seen": 9.3,
+        "last_seen": 9.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2755796,
+          13.0860949
+        ]
+      },
+      "properties": {
+        "track_id": 52,
+        "class": "building",
+        "lat": 13.0860949,
+        "lon": 80.2755796,
+        "n_frames": 12,
+        "first_seen": 9.6,
+        "last_seen": 10.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2756129,
+          13.0860036
+        ]
+      },
+      "properties": {
+        "track_id": 53,
+        "class": "building",
+        "lat": 13.0860036,
+        "lon": 80.2756129,
+        "n_frames": 9,
+        "first_seen": 9.9,
+        "last_seen": 10.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2759125,
+          13.0860362
+        ]
+      },
+      "properties": {
+        "track_id": 54,
+        "class": "building",
+        "lat": 13.0860362,
+        "lon": 80.2759125,
+        "n_frames": 2,
+        "first_seen": 9.9,
+        "last_seen": 10.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2758683,
+          13.0862949
+        ]
+      },
+      "properties": {
+        "track_id": 55,
+        "class": "building",
+        "lat": 13.0862949,
+        "lon": 80.2758683,
+        "n_frames": 4,
+        "first_seen": 10.4,
+        "last_seen": 10.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2749829,
+          13.0860034
+        ]
+      },
+      "properties": {
+        "track_id": 56,
+        "class": "person",
+        "lat": 13.0860034,
+        "lon": 80.2749829,
+        "n_frames": 3,
+        "first_seen": 9.7,
+        "last_seen": 9.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2759547,
+          13.0860486
+        ]
+      },
+      "properties": {
+        "track_id": 58,
+        "class": "building",
+        "lat": 13.0860486,
+        "lon": 80.2759547,
+        "n_frames": 1,
+        "first_seen": 10.1,
+        "last_seen": 10.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2756183,
+          13.0857241
+        ]
+      },
+      "properties": {
+        "track_id": 59,
+        "class": "building",
+        "lat": 13.0857241,
+        "lon": 80.2756183,
+        "n_frames": 3,
+        "first_seen": 10.4,
+        "last_seen": 10.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2759463,
+          13.0860253
+        ]
+      },
+      "properties": {
+        "track_id": 60,
+        "class": "building",
+        "lat": 13.0860253,
+        "lon": 80.2759463,
+        "n_frames": 1,
+        "first_seen": 10.2,
+        "last_seen": 10.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2759641,
+          13.0859985
+        ]
+      },
+      "properties": {
+        "track_id": 61,
+        "class": "building",
+        "lat": 13.0859985,
+        "lon": 80.2759641,
+        "n_frames": 1,
+        "first_seen": 10.3,
+        "last_seen": 10.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2750081,
+          13.0860063
+        ]
+      },
+      "properties": {
+        "track_id": 62,
+        "class": "person",
+        "lat": 13.0860063,
+        "lon": 80.2750081,
+        "n_frames": 4,
+        "first_seen": 10.1,
+        "last_seen": 10.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2756369,
+          13.0858112
+        ]
+      },
+      "properties": {
+        "track_id": 63,
+        "class": "building",
+        "lat": 13.0858112,
+        "lon": 80.2756369,
+        "n_frames": 6,
+        "first_seen": 10.2,
+        "last_seen": 10.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2751237,
+          13.0863364
+        ]
+      },
+      "properties": {
+        "track_id": 67,
+        "class": "person",
+        "lat": 13.0863364,
+        "lon": 80.2751237,
+        "n_frames": 4,
+        "first_seen": 10.4,
+        "last_seen": 10.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2756194,
+          13.0858335
+        ]
+      },
+      "properties": {
+        "track_id": 68,
+        "class": "building",
+        "lat": 13.0858335,
+        "lon": 80.2756194,
+        "n_frames": 3,
+        "first_seen": 10.5,
+        "last_seen": 10.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2749675,
+          13.0860898
+        ]
+      },
+      "properties": {
+        "track_id": 69,
+        "class": "person",
+        "lat": 13.0860898,
+        "lon": 80.2749675,
+        "n_frames": 1,
+        "first_seen": 10.6,
+        "last_seen": 10.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2756089,
+          13.0858676
+        ]
+      },
+      "properties": {
+        "track_id": 70,
+        "class": "building",
+        "lat": 13.0858676,
+        "lon": 80.2756089,
+        "n_frames": 1,
+        "first_seen": 10.7,
+        "last_seen": 10.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2758772,
+          13.0862651
+        ]
+      },
+      "properties": {
+        "track_id": 71,
+        "class": "building",
+        "lat": 13.0862651,
+        "lon": 80.2758772,
+        "n_frames": 1,
+        "first_seen": 10.7,
+        "last_seen": 10.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.275873,
+          13.0861926
+        ]
+      },
+      "properties": {
+        "track_id": 72,
+        "class": "building",
+        "lat": 13.0861926,
+        "lon": 80.275873,
+        "n_frames": 1,
+        "first_seen": 10.7,
+        "last_seen": 10.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2756485,
+          13.0855948
+        ]
+      },
+      "properties": {
+        "track_id": 74,
+        "class": "building",
+        "lat": 13.0855948,
+        "lon": 80.2756485,
+        "n_frames": 2,
+        "first_seen": 10.8,
+        "last_seen": 10.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2755698,
+          13.0862621
+        ]
+      },
+      "properties": {
+        "track_id": 75,
+        "class": "building",
+        "lat": 13.0862621,
+        "lon": 80.2755698,
+        "n_frames": 3,
+        "first_seen": 10.8,
+        "last_seen": 11.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2755836,
+          13.0860852
+        ]
+      },
+      "properties": {
+        "track_id": 76,
+        "class": "building",
+        "lat": 13.0860852,
+        "lon": 80.2755836,
+        "n_frames": 3,
+        "first_seen": 10.8,
+        "last_seen": 11.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2756035,
+          13.0859945
+        ]
+      },
+      "properties": {
+        "track_id": 77,
+        "class": "building",
+        "lat": 13.0859945,
+        "lon": 80.2756035,
+        "n_frames": 3,
+        "first_seen": 10.8,
+        "last_seen": 11.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2755459,
+          13.0864142
+        ]
+      },
+      "properties": {
+        "track_id": 78,
+        "class": "building",
+        "lat": 13.0864142,
+        "lon": 80.2755459,
+        "n_frames": 4,
+        "first_seen": 10.8,
+        "last_seen": 11.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2756391,
+          13.0856678
+        ]
+      },
+      "properties": {
+        "track_id": 79,
+        "class": "building",
+        "lat": 13.0856678,
+        "lon": 80.2756391,
+        "n_frames": 2,
+        "first_seen": 10.8,
+        "last_seen": 10.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2751477,
+          13.0863359
+        ]
+      },
+      "properties": {
+        "track_id": 81,
+        "class": "person",
+        "lat": 13.0863359,
+        "lon": 80.2751477,
+        "n_frames": 9,
+        "first_seen": 10.8,
+        "last_seen": 11.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2749997,
+          13.0860353
+        ]
+      },
+      "properties": {
+        "track_id": 82,
+        "class": "person",
+        "lat": 13.0860353,
+        "lon": 80.2749997,
+        "n_frames": 17,
+        "first_seen": 10.8,
+        "last_seen": 12.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2751334,
+          13.0863407
+        ]
+      },
+      "properties": {
+        "track_id": 83,
+        "class": "person",
+        "lat": 13.0863407,
+        "lon": 80.2751334,
+        "n_frames": 4,
+        "first_seen": 11.8,
+        "last_seen": 12.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.272816,
+          13.086502
+        ]
+      },
+      "properties": {
+        "track_id": 84,
+        "class": "building",
+        "lat": 13.086502,
+        "lon": 80.272816,
+        "n_frames": 2,
+        "first_seen": 15.6,
+        "last_seen": 15.8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2718994,
+          13.0862218
+        ]
+      },
+      "properties": {
+        "track_id": 85,
+        "class": "vehicle",
+        "lat": 13.0862218,
+        "lon": 80.2718994,
+        "n_frames": 16,
+        "first_seen": 17.1,
+        "last_seen": 18.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2719141,
+          13.0862316
+        ]
+      },
+      "properties": {
+        "track_id": 86,
+        "class": "vehicle",
+        "lat": 13.0862316,
+        "lon": 80.2719141,
+        "n_frames": 5,
+        "first_seen": 18.7,
+        "last_seen": 19.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.271709,
+          13.0851853
+        ]
+      },
+      "properties": {
+        "track_id": 87,
+        "class": "person",
+        "lat": 13.0851853,
+        "lon": 80.271709,
+        "n_frames": 8,
+        "first_seen": 19.5,
+        "last_seen": 20.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2716944,
+          13.0851838
+        ]
+      },
+      "properties": {
+        "track_id": 88,
+        "class": "person",
+        "lat": 13.0851838,
+        "lon": 80.2716944,
+        "n_frames": 11,
+        "first_seen": 20.4,
+        "last_seen": 21.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2717134,
+          13.0851854
+        ]
+      },
+      "properties": {
+        "track_id": 89,
+        "class": "person",
+        "lat": 13.0851854,
+        "lon": 80.2717134,
+        "n_frames": 12,
+        "first_seen": 21.5,
+        "last_seen": 22.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2726611,
+          13.0848426
+        ]
+      },
+      "properties": {
+        "track_id": 91,
+        "class": "vehicle",
+        "lat": 13.0848426,
+        "lon": 80.2726611,
+        "n_frames": 14,
+        "first_seen": 22.9,
+        "last_seen": 24.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.273193,
+          13.084153
+        ]
+      },
+      "properties": {
+        "track_id": 92,
+        "class": "person",
+        "lat": 13.084153,
+        "lon": 80.273193,
+        "n_frames": 18,
+        "first_seen": 23.9,
+        "last_seen": 25.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2726733,
+          13.0848277
+        ]
+      },
+      "properties": {
+        "track_id": 93,
+        "class": "vehicle",
+        "lat": 13.0848277,
+        "lon": 80.2726733,
+        "n_frames": 4,
+        "first_seen": 24.4,
+        "last_seen": 24.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2738308,
+          13.0850613
+        ]
+      },
+      "properties": {
+        "track_id": 94,
+        "class": "building",
+        "lat": 13.0850613,
+        "lon": 80.2738308,
+        "n_frames": 17,
+        "first_seen": 25.4,
+        "last_seen": 27.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2731995,
+          13.0841562
+        ]
+      },
+      "properties": {
+        "track_id": 95,
+        "class": "person",
+        "lat": 13.0841562,
+        "lon": 80.2731995,
+        "n_frames": 1,
+        "first_seen": 25.8,
+        "last_seen": 25.8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2746776,
+          13.0847567
+        ]
+      },
+      "properties": {
+        "track_id": 96,
+        "class": "person",
+        "lat": 13.0847567,
+        "lon": 80.2746776,
+        "n_frames": 3,
+        "first_seen": 27.0,
+        "last_seen": 27.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2747558,
+          13.0851389
+        ]
+      },
+      "properties": {
+        "track_id": 97,
+        "class": "person",
+        "lat": 13.0851389,
+        "lon": 80.2747558,
+        "n_frames": 19,
+        "first_seen": 27.2,
+        "last_seen": 29.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.274681,
+          13.0847533
+        ]
+      },
+      "properties": {
+        "track_id": 98,
+        "class": "person",
+        "lat": 13.0847533,
+        "lon": 80.274681,
+        "n_frames": 15,
+        "first_seen": 27.4,
+        "last_seen": 28.8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2756756,
+          13.0850202
+        ]
+      },
+      "properties": {
+        "track_id": 101,
+        "class": "building",
+        "lat": 13.0850202,
+        "lon": 80.2756756,
+        "n_frames": 1,
+        "first_seen": 29.3,
+        "last_seen": 29.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2757483,
+          13.0848734
+        ]
+      },
+      "properties": {
+        "track_id": 103,
+        "class": "building",
+        "lat": 13.0848734,
+        "lon": 80.2757483,
+        "n_frames": 6,
+        "first_seen": 29.4,
+        "last_seen": 29.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2758465,
+          13.0843082
+        ]
+      },
+      "properties": {
+        "track_id": 104,
+        "class": "building",
+        "lat": 13.0843082,
+        "lon": 80.2758465,
+        "n_frames": 14,
+        "first_seen": 29.6,
+        "last_seen": 31.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2757257,
+          13.0850472
+        ]
+      },
+      "properties": {
+        "track_id": 105,
+        "class": "building",
+        "lat": 13.0850472,
+        "lon": 80.2757257,
+        "n_frames": 2,
+        "first_seen": 29.4,
+        "last_seen": 29.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2747463,
+          13.0851302
+        ]
+      },
+      "properties": {
+        "track_id": 108,
+        "class": "person",
+        "lat": 13.0851302,
+        "lon": 80.2747463,
+        "n_frames": 2,
+        "first_seen": 29.4,
+        "last_seen": 29.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.275886,
+          13.0840343
+        ]
+      },
+      "properties": {
+        "track_id": 111,
+        "class": "building",
+        "lat": 13.0840343,
+        "lon": 80.275886,
+        "n_frames": 13,
+        "first_seen": 30.2,
+        "last_seen": 31.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2747143,
+          13.0830878
+        ]
+      },
+      "properties": {
+        "track_id": 115,
+        "class": "building",
+        "lat": 13.0830878,
+        "lon": 80.2747143,
+        "n_frames": 13,
+        "first_seen": 32.6,
+        "last_seen": 33.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2747165,
+          13.084071
+        ]
+      },
+      "properties": {
+        "track_id": 117,
+        "class": "vehicle",
+        "lat": 13.084071,
+        "lon": 80.2747165,
+        "n_frames": 20,
+        "first_seen": 32.3,
+        "last_seen": 34.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2733144,
+          13.0834146
+        ]
+      },
+      "properties": {
+        "track_id": 119,
+        "class": "vehicle",
+        "lat": 13.0834146,
+        "lon": 80.2733144,
+        "n_frames": 12,
+        "first_seen": 35.3,
+        "last_seen": 36.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2733272,
+          13.084066
+        ]
+      },
+      "properties": {
+        "track_id": 120,
+        "class": "vehicle",
+        "lat": 13.084066,
+        "lon": 80.2733272,
+        "n_frames": 5,
+        "first_seen": 35.3,
+        "last_seen": 35.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2732024,
+          13.0841632
+        ]
+      },
+      "properties": {
+        "track_id": 121,
+        "class": "person",
+        "lat": 13.0841632,
+        "lon": 80.2732024,
+        "n_frames": 11,
+        "first_seen": 35.5,
+        "last_seen": 36.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2733367,
+          13.0840584
+        ]
+      },
+      "properties": {
+        "track_id": 122,
+        "class": "vehicle",
+        "lat": 13.0840584,
+        "lon": 80.2733367,
+        "n_frames": 1,
+        "first_seen": 35.9,
+        "last_seen": 35.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2733298,
+          13.0840481
+        ]
+      },
+      "properties": {
+        "track_id": 123,
+        "class": "vehicle",
+        "lat": 13.0840481,
+        "lon": 80.2733298,
+        "n_frames": 3,
+        "first_seen": 36.1,
+        "last_seen": 36.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2725378,
+          13.0834051
+        ]
+      },
+      "properties": {
+        "track_id": 124,
+        "class": "building",
+        "lat": 13.0834051,
+        "lon": 80.2725378,
+        "n_frames": 8,
+        "first_seen": 37.5,
+        "last_seen": 38.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.273329,
+          13.084048
+        ]
+      },
+      "properties": {
+        "track_id": 125,
+        "class": "vehicle",
+        "lat": 13.084048,
+        "lon": 80.273329,
+        "n_frames": 7,
+        "first_seen": 36.5,
+        "last_seen": 37.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2733164,
+          13.0833922
+        ]
+      },
+      "properties": {
+        "track_id": 126,
+        "class": "vehicle",
+        "lat": 13.0833922,
+        "lon": 80.2733164,
+        "n_frames": 7,
+        "first_seen": 36.6,
+        "last_seen": 37.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2732063,
+          13.0841646
+        ]
+      },
+      "properties": {
+        "track_id": 127,
+        "class": "person",
+        "lat": 13.0841646,
+        "lon": 80.2732063,
+        "n_frames": 8,
+        "first_seen": 36.7,
+        "last_seen": 37.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2714699,
+          13.0833465
+        ]
+      },
+      "properties": {
+        "track_id": 128,
+        "class": "building",
+        "lat": 13.0833465,
+        "lon": 80.2714699,
+        "n_frames": 1,
+        "first_seen": 39.9,
+        "last_seen": 39.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.271517,
+          13.0831025
+        ]
+      },
+      "properties": {
+        "track_id": 129,
+        "class": "building",
+        "lat": 13.0831025,
+        "lon": 80.271517,
+        "n_frames": 7,
+        "first_seen": 39.3,
+        "last_seen": 39.9
+      }
+    }
+  ]
+}

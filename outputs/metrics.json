@@ -1,0 +1,21 @@
+{
+  "n_frames": 400,
+  "noisy_telemetry": {
+    "n_tracks": 99,
+    "mean_m": 1.794,
+    "median_m": 1.374,
+    "p90_m": 3.571,
+    "max_m": 8.894,
+    "pct_within_10m": 100.0
+  },
+  "true_telemetry": {
+    "n_tracks": 99,
+    "mean_m": 0.339,
+    "median_m": 0.177,
+    "p90_m": 0.409,
+    "max_m": 9.059,
+    "pct_within_10m": 100.0
+  },
+  "target_mean_m": 10.0,
+  "target_met": true
+}

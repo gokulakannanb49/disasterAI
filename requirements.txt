@@ -1,0 +1,16 @@
+numpy
+pandas
+opencv-python-headless
+pyproj
+streamlit
+folium
+streamlit-folium
+imageio-ffmpeg
+pytest
+requests
+pillow
+shapely
+plotly
+torch
+torchvision
+ultralytics

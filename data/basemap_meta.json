@@ -1,0 +1,9 @@
+{
+  "lat_min": 13.0827,
+  "lon_min": 80.2707,
+  "lat_max": 13.088140731539035,
+  "lon_max": 80.27621850588947,
+  "zoom": 19,
+  "tiles": 81,
+  "source": "Esri World Imagery"
+}
